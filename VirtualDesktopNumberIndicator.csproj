@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <AssemblyName>VirtualDesktopNumberIndicator</AssemblyName>
+    <RootNamespace>VirtualDesktopNumberIndicator</RootNamespace>
+    <Version>1.0.0</Version>
+    <Product>Virtual Desktop Number Indicator</Product>
+  </PropertyGroup>
+
+</Project>
